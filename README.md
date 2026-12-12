@@ -1,4 +1,4 @@
-# Hi, I'm Natalia Mikhailova 👋
+# Hi, I'm Natalia 👋
 
 **Senior Product Manager | Web Strategy, Growth & AI Search (AEO/GEO)**  
 Berlin, Germany (EU Work Permit) · [LinkedIn](https://www.linkedin.com/in/natalia-mikhailova/)
